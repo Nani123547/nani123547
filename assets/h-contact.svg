@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92" role="img" aria-label="Get in touch: Let’s build something great."><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C9CFF"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<radialGradient id="glow1" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#7C9CFF" stop-opacity="0.22"/><stop offset="1" stop-color="#7C9CFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0.05" cy="1" r="0.6"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.14"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern>
+</defs><text x="0" y="26" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#7C9CFF">GET IN TOUCH</text><text x="0" y="72" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#e6edf3">Let’s build something great.</text></svg>
