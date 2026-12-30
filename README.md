@@ -1,154 +1,84 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Koteswararao Kanaparthi — Engineering ideas into real impact" width="100%" />
+<img width="100%" alt="Koteswara Rao Kanaparthi on GitHub" src="https://www.gitskins.com/api/section/hero?username=Nani123547&theme=aurora" />
 
-<br/>
+<h3>Koteswara Rao Kanaparthi</h3>
 
-[![Explore My Work](https://img.shields.io/badge/Explore_My_Work-7C9CFF?style=for-the-badge&logo=vercel&logoColor=090e11)](https://nani123547.github.io/koteswararao-portfolio/#projects)
-[![Download CV](https://img.shields.io/badge/Download_CV-0E151B?style=for-the-badge&logo=readme&logoColor=7C9CFF&labelColor=0E151B&color=1C2832)](https://nani123547.github.io/koteswararao-portfolio/assets/Koteswararao_Kanaparthi_Resume.pdf)
-[![Let's Talk](https://img.shields.io/badge/Let's_Talk-0E151B?style=for-the-badge&logo=gmail&logoColor=7C9CFF&labelColor=0E151B&color=1C2832)](mailto:koteswararaokanaparthi11@gmail.com)
+Software Engineer and Python backend engineer in New Jersey, USA
 
-<br/>
-
-<img src="assets/stats.svg" alt="2+ years experience · 3,000+ PLC devices streamed · 99.9% production uptime · AWS Solutions Architect Associate" width="100%" />
-
-<br/><br/>
-<img src="assets/divider.svg" alt="" width="100%" />
-<br/><br/>
-
-<img src="assets/h-about.svg" alt="About me — Curiosity meets execution." width="100%" />
+[Portfolio](https://nani123547.github.io/koteswararao-portfolio/) &nbsp;/&nbsp;
+[Résumé](https://nani123547.github.io/koteswararao-portfolio/assets/Koteswararao_Kanaparthi_Resume.pdf) &nbsp;/&nbsp;
+[LinkedIn](https://www.linkedin.com/in/koteswararao-kanaparthi-014588362) &nbsp;/&nbsp;
+[Email](mailto:koteswararaokanaparthi11@gmail.com)
 
 </div>
 
-### I'm passionate about building reliable, intelligent systems
+I have 4 years of experience building backend services for manufacturing and financial systems. Most of my work is Python and FastAPI, with Kafka moving the events, PostgreSQL and Redis holding the data, and AWS running it all.
 
-Software Engineer with **2+ years** of experience designing and deploying production-grade ML and data systems in cloud environments. I work primarily with **Python** and **AWS** (EKS, Lambda, S3), shipping ML pipelines with PyTorch, TensorFlow and XGBoost.
+```python
+class Koteswara:
+    role    = "Software Engineer (client: Rivian)"
+    builds  = ["APIs", "event-driven services", "cloud deployments"]
+    certs   = ["AWS Solutions Architect - Associate"]
+    open_to = ["backend roles", "AI/ML engineering roles"]
+```
 
-I automate CI/CD with **Terraform** and **Kubernetes**, and build real-time ingestion pipelines with **Kafka** and **FastAPI** — always aiming for reliability, observability, and systems that scale cleanly under load.
+## What changed because of the work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Result | How | Where |
+|:--|:--|:--|
+| **30%** faster deployments | Terraform and CI/CD automation | Rivian |
+| **20%** quicker issue resolution | Dashboards and alerts | Rivian |
+| **10%** better API performance | Async processing and code optimization | Rivian |
+| **25%** less manual reporting | Python and Airflow ETL | Wipro |
+| **18%** fewer recurring issues | Backend fixes and defect resolution | Wipro |
+| **15%** faster database queries | SQL tuning and indexing | Wipro |
 
-**🎓 Education**
+## Experience
 
-**Master's in Computer Science and Engineering**<br/>
-Pace University, USA
+**Software Engineer, client: Rivian** (January 2024 to present, New Jersey)<br/>
+FastAPI microservices for manufacturing applications, Kafka event processing for production data, and deployments on EKS with Terraform. Monitoring runs on Prometheus, Grafana and CloudWatch. I also contributed to AI-based anomaly detection for equipment monitoring.
 
-Bachelor's in Computer Science and Engineering<br/>
-Andhra Loyola Institute of Engineering and Technology, India
+**Software Engineer, client: Wipro** (March 2021 to March 2023, India)<br/>
+Java and Spring Boot modules for financial transaction processing, REST APIs for internal banking applications, Airflow ETL on AWS, React dashboards, and OAuth 2.0 and JWT authentication.
 
-</td>
-<td width="50%" valign="top">
+## Projects
 
-**☁️ Certification**
+**AI-Powered Document Intelligence Platform**<br/>
+Ingests documents, searches them by meaning and answers questions about them, with prompts designed to reduce hallucinations.<br/>
+`Python` `FastAPI` `OpenAI API` `PostgreSQL` `AWS`
 
-**AWS Certified Solutions Architect – Associate**<br/>
-Cloud architecture, high availability, security and cost-optimized AWS designs.
-
-</td>
-</tr>
-</table>
+**Real-Time Event Processing Pipeline**<br/>
+Python producers and consumers on Kafka, containerized with Docker, run on Kubernetes and watched with Prometheus and Grafana.<br/>
+`Python` `Kafka` `Docker` `Kubernetes` `Grafana`
 
 <div align="center">
-<br/>
-<img src="assets/divider.svg" alt="" width="100%" />
-<br/><br/>
-<img src="assets/h-skills.svg" alt="Expertise — The tools behind the craft." width="100%" />
-<br/>
-<img src="assets/skills.svg" alt="Python, Java, JavaScript, SQL, PyTorch, TensorFlow, Kafka, Airflow, AWS, Kubernetes, Docker, Terraform, FastAPI, Redis, gRPC" width="100%" />
-<br/><br/>
-<img src="assets/divider.svg" alt="" width="100%" />
-<br/><br/>
-<img src="assets/h-experience.svg" alt="Career — Where I've made an impact." width="100%" />
+<img width="100%" alt="Pinned projects" src="https://www.gitskins.com/api/section/projects?username=Nani123547&theme=aurora" />
 </div>
 
-<table>
-<tr>
-<td>
+## Toolbox
 
-### Software Engineer · Rivian
-<sub>**Jan 2025 – Present** &nbsp;·&nbsp; New Jersey, USA</sub>
+| | |
+|:--|:--|
+| Languages | Python, Java, SQL, JavaScript, TypeScript, Bash |
+| Backend | FastAPI, Flask, Spring Boot, REST, gRPC, WebSocket, API Gateway |
+| Data and events | Kafka, Airflow, PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, Oracle |
+| Cloud and delivery | AWS (EC2, S3, Lambda, ECS, EKS, IAM), Docker, Kubernetes, Terraform, Jenkins |
+| Observability | Prometheus, Grafana, ELK, Splunk, CloudWatch |
+| AI and ML | OpenAI APIs, PyTorch, TensorFlow, XGBoost, prompt engineering |
+| Frontend | React, Redux, Node.js |
+| Security | OAuth 2.0, JWT, role-based access control |
 
-- Designed and deployed a real-time material flow orchestration service using **Python (FastAPI)** and **Redis**, reducing production line bottlenecks by **10%** with sub-millisecond response times.
-- Built high-throughput data pipelines with **Apache Kafka** to ingest telemetry from **3,000+ PLC devices**, using NumPy and Pandas for real-time validation.
-- Developed a hybrid **gRPC + REST** framework for manufacturing dashboards, reducing service latency by **15%**.
-- Automated MLOps and CI/CD with **GitLab CI, Terraform, Docker, Kubernetes (EKS)** — near-zero-downtime releases and **99.9%** uptime.
-- Integrated AI-driven anomaly detection (**PyTorch, Keras, scikit-learn**) on **AWS SageMaker**, cutting unplanned downtime by **8%**.
-- Defined production KPIs with **Prometheus & Grafana**, improving feedback loop efficiency by **20%**; deployed ML models behind **API Gateway + SQS** for EV fleet apps.
-
-`Python` `FastAPI` `Kafka` `Redis` `gRPC` `Kubernetes` `Terraform` `PyTorch` `AWS`
-
-</td>
-</tr>
-<tr>
-<td>
-
-### Software Engineer · American Express
-<sub>**Jan 2023 – Oct 2023** &nbsp;·&nbsp; India</sub>
-
-- Built full-stack modules for **Finacle Core Banking** with Java (J2EE) and JavaScript for transactions, customer management, and regulatory reporting.
-- Backend with **Java, Spring Boot, JDBC, JPA/Hibernate, Oracle**; optimized SQL and stored procedures for high-volume EOD processing (**+15%**).
-- Designed cloud-native ETL with **Python (Pandas, NumPy)** and **Apache Airflow** on AWS (EC2, S3).
-- Shipped a **React** admin dashboard with **Node.js + GraphQL** for real-time monitoring (**−18%** support tickets).
-- Led Agile (Scrum) adoption, improving delivery predictability by **25%**.
-
-`Java` `Spring Boot` `Oracle` `React` `GraphQL` `Airflow` `Python` `AWS`
-
-</td>
-</tr>
-</table>
+## On GitHub
 
 <div align="center">
-<br/>
-<img src="assets/divider.svg" alt="" width="100%" />
-<br/><br/>
-<img src="assets/h-projects.svg" alt="Portfolio — A few things I've built." width="100%" />
+<img width="100%" alt="GitHub stats" src="https://www.gitskins.com/api/section/stats?username=Nani123547&theme=aurora" />
+<img width="100%" alt="Languages used" src="https://www.gitskins.com/api/section/stack?username=Nani123547&theme=aurora" />
+<img width="100%" alt="Contribution graph with snake animation" src="https://www.gitskins.com/api/section/heatmap?username=Nani123547&theme=aurora&style=snake" />
 </div>
 
-Experiments and explorations at the intersection of data, intelligence, and the web.
+## Education
 
-| Project | Category | Focus |
-|---|---|---|
-| [**koteswararao-portfolio**](https://github.com/Nani123547/koteswararao-portfolio) | Full-Stack | Personal site — ML, data & cloud narrative |
-| [**Predicting-Wine-Quality-Using-Machine-Learning**](https://github.com/Nani123547/Predicting-Wine-Quality-Using-Machine-Learning) | ML & Data | ML modeling & evaluation |
-| [**BMI-EDA-Project**](https://github.com/Nani123547/BMI-EDA-Project) | ML & Data | Exploratory data analysis |
-| [**Tax-filling-system**](https://github.com/Nani123547/Tax-filling-system) | Full-Stack | Full-stack application |
-| [**DSA_PYTHON**](https://github.com/Nani123547/DSA_PYTHON) | Foundations | Data structures & algorithms in Python |
+**MS in Computer Science**, Pace University, New York (September 2023 to May 2025)<br/>
+**B.Tech in Computer Science and Engineering**, Andhra Loyola Institute of Engineering and Technology, India (August 2019 to May 2023)
 
-> Full project gallery → [**Portfolio · Projects**](https://nani123547.github.io/koteswararao-portfolio/#projects)
-
-<div align="center">
-<br/>
-<img src="assets/divider.svg" alt="" width="100%" />
-<br/><br/>
-
-### GitHub pulse
-
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Nani123547&show_icons=true&hide_border=false&border_color=1C2832&bg_color=0E151B&title_color=7C9CFF&icon_color=7C9CFF&text_color=E6EDF3&border_radius=16&count_private=true" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nani123547&layout=compact&hide_border=false&border_color=1C2832&bg_color=0E151B&title_color=7C9CFF&text_color=E6EDF3&border_radius=16" />
-
-<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Nani123547&hide_border=false&border_radius=16&background=0E151B&stroke=1C2832&ring=7C9CFF&fire=A78BFA&currStreakLabel=7C9CFF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B9BAB&dates=8B9BAB" />
-
-<br/>
-<img src="assets/divider.svg" alt="" width="100%" />
-<br/><br/>
-<img src="assets/h-contact.svg" alt="Get in touch — Let's build something great." width="100%" />
-</div>
-
-I'm open to **full-time roles**, contract work, and collaborations around ML systems, data platforms, and cloud architecture.
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:koteswararaokanaparthi11@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/15512207828)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Nani123547)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C9CFF?style=for-the-badge&logo=vercel&logoColor=090e11)](https://nani123547.github.io/koteswararao-portfolio/#home)
-
-📍 New Jersey, USA &nbsp;·&nbsp; ✉️ koteswararaokanaparthi11@gmail.com &nbsp;·&nbsp; ☎ +1 551 220 7828
-
-<br/>
-
-<img src="assets/footer.svg" alt="KK — Build. Ship. Scale." width="100%" />
-
-</div>
