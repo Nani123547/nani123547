@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Koteswara Rao Kanaparthi, software engineer and Python backend engineer"/>
+<img src="assets/v2/hero.svg" width="100%" alt="Koteswara Rao Kanaparthi, software engineer">
 
 [Portfolio](https://nani123547.github.io/koteswararao-portfolio/) &nbsp;/&nbsp;
 [Résumé](https://nani123547.github.io/koteswararao-portfolio/assets/Koteswararao_Kanaparthi_Resume.pdf) &nbsp;/&nbsp;
@@ -9,20 +9,30 @@
 
 </div>
 
-I have 4 years of experience building backend services for manufacturing and financial systems. Most of my work is Python and FastAPI, with Kafka moving the events, PostgreSQL and Redis holding the data, and AWS running it all.
+I build backend services for manufacturing and financial systems, with 4 years of experience. I'm based in New Jersey, hold the AWS Solutions Architect (Associate) certification, and I'm open to backend and AI/ML engineering roles.
 
-I hold the AWS Certified Solutions Architect (Associate) certification, and I'm open to backend and AI/ML engineering roles.
+At Rivian I've supported work that cut deployment time by 30% and issue resolution time by 20%. At Wipro, automating ETL reduced manual reporting effort by 25%.
 
-<img src="assets/results.svg" width="100%" alt="30% faster deployments, 20% quicker issue resolution, 25% less manual reporting, 15% faster database queries"/>
+## Selected projects
 
-## Projects
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/Nani123547/ev-service-copilot"><img src="assets/v2/ev.svg" width="100%" alt="EV Service Copilot"></a><br><a href="https://github.com/Nani123547/ev-service-copilot">Code</a> &nbsp; <a href="https://ev-service-copilot.onrender.com/">Live demo</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nani123547/banking-compliance-qa-assistant"><img src="assets/v2/banking.svg" width="100%" alt="Banking Compliance Q&amp;A"></a><br><a href="https://github.com/Nani123547/banking-compliance-qa-assistant">Code</a> &nbsp; <a href="https://banking-compliance-app-assistant-koteswararaokanaparthi.streamlit.app/">Live demo</a></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/Nani123547/ml-inference-async-api"><img src="assets/v2/ml.svg" width="100%" alt="ML Inference API"></a><br><a href="https://github.com/Nani123547/ml-inference-async-api">Code</a> &nbsp; <a href="https://ml-inference-async-api.onrender.com/">Live demo</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nani123547/telemetry-anomaly-agent"><img src="assets/v2/agent.svg" width="100%" alt="Telemetry Anomaly Agent"></a><br><a href="https://github.com/Nani123547/telemetry-anomaly-agent">Code</a></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/Nani123547/live-telemetry-dashboard"><img src="assets/v2/live.svg" width="100%" alt="Live Telemetry Dashboard"></a><br><a href="https://github.com/Nani123547/live-telemetry-dashboard">Code</a></td>
+<td width="50%" align="center"><a href="https://github.com/Nani123547/resume-job-match-analyzer"><img src="assets/v2/resume.svg" width="100%" alt="Resume Match Analyzer"></a><br><a href="https://github.com/Nani123547/resume-job-match-analyzer">Code</a></td>
+</tr>
+</table>
 
-<p align="center">
-<a href="https://github.com/Nani123547/ev-service-copilot"><img src="assets/ev.svg" width="49%" alt="EV Service Copilot"/></a>
-<a href="https://github.com/Nani123547/banking-compliance-qa-assistant"><img src="assets/banking.svg" width="49%" alt="Banking Compliance Q&A"/></a>
-<a href="https://github.com/Nani123547/ml-inference-async-api"><img src="assets/ml.svg" width="49%" alt="ML Inference API"/></a>
-<a href="https://github.com/Nani123547/telemetry-anomaly-agent"><img src="assets/telemetry.svg" width="49%" alt="Telemetry Anomaly Agent"/></a>
-</p>
+## The path so far
+
+<img src="assets/v2/path.svg" width="100%" alt="B.Tech 2019, Wipro 2021, MS at Pace University 2023, Rivian 2024">
 
 ## Experience
 
